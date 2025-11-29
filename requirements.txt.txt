@@ -1,0 +1,13 @@
+# requirements.txt
+
+# Librería principal para el reconocimiento facial
+deepface
+
+# Librería para el acceso a la cámara y manipulación de imágenes (incluye cv2)
+opencv-python
+
+# Librería fundamental para DeepFace/TensorFlow (manejo de arrays)
+numpy
+
+# Paquete auxiliar requerido por DeepFace para la compatibilidad con TensorFlow 2.x
+tf-keras
